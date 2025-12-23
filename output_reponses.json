@@ -1,0 +1,8 @@
+{
+  "equipe": "511-kenderhein",
+  "reponses": {
+    "guide": {
+      "1": "Guide: Recharge par Bon de commande - Complément\nSection: Sélection du compte de l’abonné pour la recharge\nRésumé: Complément au guide de recharge par bon de commande, destiné à la prise en charge des recharges pour les abonnés ayant une relation de paiement complet dans un groupe, en précisant le choix du bon compte lors du paiement.\n\nPrérequis:\n- Le bon de commande doit être préalablement enregistré sur un abonné prépayé.\n- L’abonné doit appartenir à un groupe pour lequel la relation de paiement est « paiement complet ». \n- L’utilisateur doit connaître le compte exact de l’abonné à utiliser pour le paiement.\n\nÉtapes:\n1. Identifier le compte de l’abonné: Depuis la fiche abonné, noter le compte à utiliser pour la recharge. Le guide montre que le compte qui apparaît par défaut peut être celui du groupe ; il est nécessaire de sélectionner le compte de l’abonné concerné.\n2. Choisir le compte correct dans la liste déroulante: Lors de la préparation du paiement par bon de commande, utiliser la liste déroulante pour choisir le compte de l’abonné concerné, plutôt que le compte générique du groupe.\n\nDocument: Guides/Guide NGBSS Recharge par bon de commande - complément.pdf"
+    }
+  }
+}
